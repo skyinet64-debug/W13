@@ -148,9 +148,51 @@
       color: var(--text-muted);
       font-size: 0.9rem;
     }
+  
+    .site-nav {
+      background: #fff;
+      border-bottom: 1px solid #f0eae1;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      font-family: "Noto Sans TC", sans-serif;
+    }
+    .site-nav-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 16px;
+    }
+    .site-nav a {
+      text-decoration: none;
+      color: #3d405b;
+      font-size: 0.95rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .site-nav a:hover,
+    .site-nav a.active {
+      background: #fff5eb;
+      color: #e07a5f;
+      font-weight: 700;
+    }
   </style>
 </head>
 <body>
+  <nav class="site-nav" aria-label="主導覽列">
+    <div class="site-nav-inner">
+      <a href="index.html">首頁</a>
+      <a href="price-calculator.html">費用試算</a>
+      <a href="booking.html">預約單</a>
+      <a href="checklist.html" class="active">小檢查</a>
+      <a href="age-calculator.html">年齡換算</a>
+      <a href="member.html">會員專區</a>
+    </div>
+  </nav>
   <header>
     <div class="container">
       <div class="top-bar">
